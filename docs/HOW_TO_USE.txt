@@ -1,0 +1,4 @@
+MantOS AssetGrab - How to Use
+
+1. Run MantOS - AssetGrab.exe --url <URL> --headless --output downloads.
+2. Extracted asset URLs save to extracted_urls.json and download automatically.

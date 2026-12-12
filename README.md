@@ -6,6 +6,8 @@
 
 A Python CLI and Playwright-powered 3D asset extractor that intercepts network responses on interactive web pages to detect and multi-thread download `.glb`, `.gltf`, `.bin`, `.ktx2`, `.draco`, `.fbx`, `.obj`, `.dae`, `.3ds`, and `.ply` files cleanly.
 
+![MantOS AssetGrab Preview](screenshots/preview.png)
+
 ---
 
 ## Features
@@ -34,6 +36,8 @@ MantOS AssetGrab/
 └── docs/
     ├── HOW_TO_USE.txt
     └── LICENSE.txt
+└── screenshots/
+    └── preview.png
 ```
 
 ---
@@ -72,3 +76,4 @@ Mantra Riziya
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
